@@ -6,4 +6,6 @@ Please take a look at the latest [documentation](https://docs.microsoft.com/en-u
 
 ## Want to publish a connector to our platform? 
 - If you're the end service owner to the connector, follow the instructions here [here](https://docs.microsoft.com/en-us/connectors/custom-connectors/submit-certification).
-- If you're not the end service owner to the connector, you can submit your connector to the independent publisher connector folder. Please review the instructions in the readme.md and read through the manifesto.
+- If you're not the end service owner to the connector, you can submit your connector to the independent publisher connector folder. As part of submitting the connector, you agree to maintaining that connector and having your name listed in the product as the publisher. Please review the instructions in the readme.md and read through the manifesto. 
+
+If you want to submit a sample connector to our repository and don't want it to be published to our platform, you can submit it to the custom connector folder.
